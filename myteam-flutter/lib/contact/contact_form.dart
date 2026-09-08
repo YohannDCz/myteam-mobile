@@ -10,13 +10,13 @@ class ContactForm extends StatelessWidget {
       Container(
           width: double.infinity,
           height: 1130.0,
-          color: Color(0xFF014E56),
+          color: const Color(0xFF014E56),
           child: Padding(
             padding: const EdgeInsets.only(top: 80.0),
             child: Column(children: [
-              Padding(
-                padding: const EdgeInsets.only(bottom: 40.0),
-                child: Column(children: const [
+              const Padding(
+                padding: EdgeInsets.only(bottom: 40.0),
+                child: Column(children: [
                   Padding(
                     padding: EdgeInsets.only(bottom: 16.0),
                     child: Text(
@@ -299,14 +299,14 @@ class MyCustomFormState extends State<MyCustomForm> {
               alignment: Alignment.bottomLeft,
               child: ElevatedButton(
                 style: ButtonStyle(
-                  backgroundColor: MaterialStateProperty.all<Color>(Colors.white),
-                  fixedSize: MaterialStateProperty.all(const Size(123, 48)),
-                  shape: MaterialStateProperty.all<RoundedRectangleBorder>(
+                  backgroundColor: WidgetStateProperty.all<Color>(Colors.white),
+                  fixedSize: WidgetStateProperty.all(const Size(123, 48)),
+                  shape: WidgetStateProperty.all<RoundedRectangleBorder>(
                     RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(999.0),
                     ),
                   ),
-                  side: MaterialStateProperty.all(BorderSide.none),
+                  side: WidgetStateProperty.all(BorderSide.none),
                 ),
                 onPressed: () {
                   // Validate returns true if the form is valid, or false otherwise.

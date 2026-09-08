@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
+import 'package:myteam_multiplepage_website/contact/contact.dart';
+
 class Contactus extends StatelessWidget {
   const Contactus({
     super.key,
@@ -29,29 +31,37 @@ class Contactus extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 24.0),
-          Container(
-              width: 153.0,
-              height: 48.0,
-              decoration: BoxDecoration(
-                  border: Border.all(
-                    color: Colors.black,
-                    width: 2.0,
+          GestureDetector(
+            onTap: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const Contact()),
+              );
+            },
+            child: Container(
+                width: 153.0,
+                height: 48.0,
+                decoration: BoxDecoration(
+                    border: Border.all(
+                      color: Colors.black,
+                      width: 2.0,
+                    ),
+                    borderRadius: BorderRadius.circular(999.0)),
+                child: const Center(
+                  child: Padding(
+                    padding: EdgeInsets.only(bottom: 4.0),
+                    child: Text('contact us',
+                        style: TextStyle(
+                          fontSize: 18,
+                          height: 1.56,
+                          fontFamily: 'Livvic',
+                          fontWeight: FontWeight.w600,
+                          color: Colors.black,
+                          decoration: TextDecoration.none,
+                        )),
                   ),
-                  borderRadius: BorderRadius.circular(999.0)),
-              child: const Center(
-                child: Padding(
-                  padding: EdgeInsets.only(bottom: 4.0),
-                  child: Text('contact us',
-                      style: TextStyle(
-                        fontSize: 18,
-                        height: 1.56,
-                        fontFamily: 'Livvic',
-                        fontWeight: FontWeight.w600,
-                        color: Colors.black,
-                        decoration: TextDecoration.none,
-                      )),
-                ),
-              ))
+                )),
+          )
         ]),
       )
     ]);

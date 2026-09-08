@@ -106,7 +106,7 @@ class LastCard extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                   SvgPicture.asset('assets/icons/icon-twitter.svg'),
-                  SizedBox(width: 16.0),
+                  const SizedBox(width: 16.0),
                   SvgPicture.asset('assets/icons/icon-linkedin.svg'),
                 ])
               ]),
@@ -122,7 +122,11 @@ class LastCard extends StatelessWidget {
                     borderRadius: BorderRadius.circular(999.0),
                     color: const Color(0xFF79C8C7),
                   ),
-                  child: SvgPicture.asset("assets/icons/icon-close.svg", width: 16, height: 16, fit: BoxFit.scaleDown, color: Color(0xFF012F34))),
+                  child: SvgPicture.asset("assets/icons/icon-close.svg",
+                    width: 16,
+                    height: 16,
+                    fit: BoxFit.scaleDown,
+                    colorFilter: const ColorFilter.mode(Color(0xFF012F34), BlendMode.srcIn))),
             ),
           ])
         ),

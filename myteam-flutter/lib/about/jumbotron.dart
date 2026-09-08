@@ -10,10 +10,10 @@ class Jumbotron extends StatelessWidget {
       children: [Container(
         width: double.infinity,
         height: 440.0,
-        color: Color(0xFF014E56),
-        child: Padding(
-          padding: const EdgeInsets.only(top: 80.0, left: 24.0, right: 24.0, bottom: 108.0),
-          child: Column(children: const [
+        color: const Color(0xFF014E56),
+        child: const Padding(
+          padding: EdgeInsets.only(top: 80.0, left: 24.0, right: 24.0, bottom: 108.0),
+          child: Column(children: [
             Text("About",
                 style: TextStyle(
                   fontSize: 40,

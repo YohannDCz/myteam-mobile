@@ -11,7 +11,7 @@ class Clients extends StatelessWidget {
         Container(
           width: double.infinity,
           height: 632.0,
-          color: Color(0xFF012F34),
+          color: const Color(0xFF012F34),
         ),
         Positioned(top: -100.0, left: -100.0, child: SvgPicture.asset("assets/background/bg-pattern-about-4.svg")),
         Center(
@@ -29,7 +29,7 @@ class Clients extends StatelessWidget {
                     color: Colors.white,
                   ),
                 ),
-                SizedBox(height: 64.0),
+                const SizedBox(height: 64.0),
                 Padding(
                   padding: const EdgeInsets.only(bottom: 58.0),
                   child: Image.asset(

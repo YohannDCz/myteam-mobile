@@ -20,7 +20,7 @@ class Contact extends StatelessWidget {
               onTap: () {
                 Navigator.push(
                   context,
-                  MaterialPageRoute(builder: (context) => const Placeholder()),
+                  MaterialPageRoute(builder: (context) => const Home()),
                 );
               },
               child: SvgPicture.asset(
@@ -32,6 +32,15 @@ class Contact extends StatelessWidget {
             ),
           ),
           centerTitle: false,
+          actions: [
+            Builder(
+              builder: (context) => IconButton(
+                icon: SvgPicture.asset('assets/icons/icon-hamburger.svg', width: 24, height: 24),
+                tooltip: 'Open menu',
+                onPressed: () => Scaffold.of(context).openEndDrawer(),
+              ),
+            ),
+          ],
         ),
         endDrawer: Drawer(
             width: 255.0,

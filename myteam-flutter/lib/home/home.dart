@@ -41,6 +41,15 @@ class _HomeState extends State<Home> {
           ),
         ),
         centerTitle: false,
+        actions: [
+          Builder(
+            builder: (context) => IconButton(
+              icon: SvgPicture.asset('assets/icons/icon-hamburger.svg', width: 24, height: 24),
+              tooltip: 'Open menu',
+              onPressed: () => Scaffold.of(context).openEndDrawer(),
+            ),
+          ),
+        ],
       ),
       endDrawer: Drawer(
           width: 255.0,
