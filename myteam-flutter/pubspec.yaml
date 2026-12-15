@@ -1,0 +1,44 @@
+name: myteam_multiplepage_website
+description: Flutter version of the myteam multi-page website (Frontend Mentor challenge).
+publish_to: 'none'
+
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.6.0
+  material_ui: ^1.14.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/avatars/
+    - assets/background/
+    - assets/icons/
+    - assets/logos/
+
+  fonts:
+    - family: Livvic
+      fonts:
+        - asset: assets/fonts/Livvic-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Livvic-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/Livvic-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Livvic-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Livvic-BoldItalic.ttf
+          weight: 700
+          style: italic
