@@ -1,11 +1,11 @@
 {
-    "name": "myteam_multiplepage_website",
-    "short_name": "myteam_multiplepage_website",
+    "name": "myteam",
+    "short_name": "myteam",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#014E56",
+    "theme_color": "#014E56",
+    "description": "myteam: build and manage distributed teams.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
