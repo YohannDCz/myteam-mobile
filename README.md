@@ -10,6 +10,38 @@ A Flutter version of the [myteam multi-page website](https://www.frontendmentor.
   - Name, Email Address and Message are required ("This field is required")
   - the email must be well formed ("Please use a valid email address")
 
+## Design
+
+Home, About and Contact on each screen size.
+
+<p align="center">
+  <img src="docs/screenshots/responsive.jpg" alt="myteam on desktop, tablet and phone" width="100%">
+</p>
+
+### Desktop
+
+<p align="center">
+  <img src="docs/screenshots/desktop-1.jpg" alt="myteam, desktop: Home" width="32%">
+  <img src="docs/screenshots/desktop-2.jpg" alt="myteam, desktop: About" width="32%">
+  <img src="docs/screenshots/desktop-3.jpg" alt="myteam, desktop: Contact" width="32%">
+</p>
+
+### Tablet
+
+<p align="center">
+  <img src="docs/screenshots/tablet-1.jpg" alt="myteam, tablet: Home" width="24%">
+  <img src="docs/screenshots/tablet-2.jpg" alt="myteam, tablet: About" width="24%">
+  <img src="docs/screenshots/tablet-3.jpg" alt="myteam, tablet: Contact" width="24%">
+</p>
+
+### Mobile
+
+<p align="center">
+  <img src="docs/screenshots/mobile-1.jpg" alt="myteam, mobile: Home" width="19%">
+  <img src="docs/screenshots/mobile-2.jpg" alt="myteam, mobile: About" width="19%">
+  <img src="docs/screenshots/mobile-3.jpg" alt="myteam, mobile: Contact" width="19%">
+</p>
+
 ## Project layout
 
 ```
